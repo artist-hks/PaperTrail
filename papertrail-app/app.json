@@ -11,7 +11,9 @@
       "resizeMode": "contain",
       "backgroundColor": "#FFFFFF"
     },
-    "assetBundlePatterns": ["**/*"],
+    "assetBundlePatterns": [
+      "**/*"
+    ],
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.papertrail.ai",
@@ -33,7 +35,8 @@
     "plugins": [
       "expo-router",
       "expo-secure-store",
-      "expo-document-picker"
+      "expo-document-picker",
+      "expo-font"
     ],
     "scheme": "papertrail",
     "extra": {

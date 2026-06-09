@@ -30,7 +30,11 @@ const getScoreBg = (score: number): string => {
   return Colors.errorLight;
 };
 
-const AnimatedCircle = Animated.createAnimatedComponent(Circle);
+const CircleWrapper = React.forwardRef((props: any, ref) => {
+  const { collapsable, ...rest } = props;
+  return <Circle ref={ref as any} {...rest} />;
+});
+const AnimatedCircle = Animated.createAnimatedComponent(CircleWrapper);
 
 export const ComplianceRing: React.FC<ComplianceRingProps> = ({
   score,
